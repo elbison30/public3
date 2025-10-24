@@ -1,0 +1,17 @@
+{
+    "chart_title": "Favorite Foods",
+    "data_points": [
+        {
+            "Category": "Hours of sleep",
+            "value": 8
+        },
+        {
+            "Category": "Gym sessions per week",
+            "value": 6
+        },
+        {
+            "Category": "Study hours",
+            "value": 3
+        }
+    ]
+}
